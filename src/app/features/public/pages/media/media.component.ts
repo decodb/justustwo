@@ -10,8 +10,8 @@ import { RouterLink } from '@angular/router';
 export class MediaComponent {
   readonly photos = [
     { src: 'image1.jpg', caption: '{ favourite picture. ❤️ }' },
-    { src: 'image2.jpg', caption: '{ our first date, two days after meeting. 🥹 }' },
-    { src: 'image3.jpg', caption: '{ i love her toes. 🤭 }' },
+    { src: 'image2.jpg', caption: '{ our first date. 🥹 }' },
+    { src: 'image3.jpg', caption: '{ two days after meeting up.  }' },
     { src: 'image4.jpg', caption: '{ barca lost here. 😂 }' },
     { src: 'image5.jpg', caption: '{ made her a Sundowns fan. 💛 }' },
     { src: 'image6.jpg', caption: '{ my jerseys look better on her. 🥰 }' },
@@ -25,7 +25,7 @@ export class MediaComponent {
     { src: 'image12.jpg', caption: '{ i love her cooking. 😋 }' },
     { src: 'image13.jpg', caption: '{ more of her food. 🥰 }' },
     { src: 'image14.jpg', caption: '{ disturbing my gaming time. 🎮🤭 }' },
-    { src: 'image15.jpg', caption: '{ still love her toes. 😂❤️ }' },
+    { src: 'image15.jpg', caption: '{ i love her toes. 😂❤️ }' },
     { src: 'image16.jpg', caption: '{ my pretty girl. 😍 }' },
     { src: 'image17.jpg', caption: '{ she got me into drawing. 🎨 }' },
     { src: 'image18.jpg', caption: '{ bedtime is 22:00 with her. 💤 }' },
